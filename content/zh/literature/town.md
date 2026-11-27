@@ -1,5 +1,5 @@
 ---
-title: town
+title: 小镇
 date: 2026-11-27T17:06:19+08:00
 draft: false
 series: []
