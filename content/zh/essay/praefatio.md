@@ -7,7 +7,6 @@ tags: []
 math: true
 ShowToc: true
 ---
-
 ## 序幕
 
 > 我向全能的上帝、也向你们——他的肢体——提出一桩关于我们主上教宗的控诉：他以如此压倒性的悲伤折磨我的心，令这位已在苦涩中衰老的老者灵魂不得安宁。他为何取走了我们的那本书？那本书显然是我从我这贫乏而孱弱的才智中，费尽力气才挖掘出来，又如父亲怀中独子般被我拥抱。你们应当知道，他取走的那部作品有多重要。他既知道自己无法从我这里以别的方式得到它，便当着我的面把它交给了至圣救主修院的院长大人，命他抄录。可是到了夜里，他却在我不晓得的情况下把它带走，塞进了他的书柜里。当然，这就是他司铎身份之洁净的品格，或者更确切地说，这就是他教宗纯洁的证明。而当我为此抱怨时，他微笑着，温柔地抚摸我的头，仿佛那是一滴精炼的油。他的口迸发笑声，而他的手却扇我耳光；他用言语奉承我，却用实物攻击我——换句话说，他把一位司铎当成逗乐的小丑来对待。[^1]
@@ -2278,11 +2277,63 @@ Gledhill 提到 Parma 的教会参议会（cathedral chapter）在当地教育�
 
 ##### 失眠患者
 
-> 他们在旷野中各处、无论何时都赤足而行；在小室里连鞋套（`caligae`）也不穿。至于其余属灵的操练，即惩戒（`metanoeae`）、掌击（`palmatae`）、双臂长伸的祈祷，他们按各人的热忱与能力所及，殷勤地从事。他们守夜的习惯是这样：时辰的记号一响，集会之后便在黎明前诵完整部《诗篇》。彼得却远远提早醒来，先于这共同的记号；集会之后夜里所余的一切时间，他都竭力以不断的守夜度过，免得自己既在份外之事上也勉力扩展，反倒看似破坏了共同的定规（`canon`）。因为他知道，由公共法规所定的，比由私人意愿所付出的更为神圣；而白白的献礼无论多大，也绝不能使献礼者免除律法的命令，以致他仍须勤谨完成律法所规定的事：他固然可以因虔诚而添加任何事，却不可以私意废除祖宗的定制。因为自愿之事确能加增功德，却绝不能免除律法所要求的事。后来，当他这样彻夜守夜时，竟患了极重的脑疾，以致几乎连少许睡眠都难以恢复；待他用上药物，靠神的帮助从所得之病康复之后，他学会了审慎行事：既竭力避免松懈的怠惰，也以明智的节制约束急躁的奔突。他既以严格的纪律守着小室的岗位，又在惯常的诵唱、祈求和祷告完毕之后，以勤勉的默想专心诵读，他在神圣经文中显出的学识之大，是他先前在世俗学问中所未曾显出的。
->
-> （hic erat, ut quatuor in hebdomada diebus, pane et aqua contenti, tertia et quinta feria pauxillum leguminis sumerent, quod videlicet singulis in suis cellulis decoquebant. Jejuniorum quippe diebus nequaquam pro suo libito cuiquam de pane sumere licebat, sed id quod praefixa mensura praebebat. Porro de vini usu quid memorem, cum nisi pro sacrificio, seu forsitan pro aegro vinum ibidem tunc prorsus deesse feratur? Nudipedalia passim per eremum cunctis temporibus exercebant; in cellis vero nec caligas induebant. Caeteris autem spiritualibus exercitiis, disciplinae videlicet metanoeis, palmatis, prolixis ulnarum extensionibus, sedulo, prout cuique fervor virtusque merant, incumbebant. Porro vigiliarum hunc morem servabant, ut, signo temporis personante, totum post synaxim Psalterium ante lucem complerent. Petrus vero hoc commune signum longe vigilando praeveniens, quidquid tamen noctis post synaxim restabat, continuatis excubiis transigere satagebat, ne communem scilicet videretur canonem solvere, qui ad injussa quoque se conabatur extendere. Noverat enim sacratius fore quod publica lege taxatur quam quod institutione privata dependitur, et quod gratuita munera, quantumlibet grandia, minime valeant a mandato legis offerentem absolvere, quo minus quae lege praefixa sunt studeat diligenter implere, cui nimirum licet quaelibet pro devotione adjicere, non tamen instituta majorum propriis amovere. Voluntaria quippe augere merito possunt, excusare omnino quae legis sunt, nequeunt. Denique dum hujuscemodi pernoctaret excubiis, tantam laesi cerebri passionem contraxit, quo vix vel modico somno jam refici posset, atque postquam, adhibito medicamine, de concepta passione divina opitulatione convaluit, sic jam discrete agere didicit, quatenus et remissionis torporem vitare, et praecipitationis cursum prudenti moderatione cohibere satageret. Qui nimirum dum cellulae stationem rigida censura servaret, et post assuetum psalmodiae, precum atque orationum persolutum sedula meditatione lectioni vacaret, tanta divinarum Scripturarum scientia claruit quanta saecularium antea non claruerat.）
+刚刚我们也能看到，即使有圣徒传记的修饰，但结合达米安本人的书信，也能看出，他早年对自己要求很高，除了卷世俗学问，在选择隐修生活上也不仅有审慎考量，还相当果断、下得去手。那么他进了隐修院后会怎么样呢？
 
-不睡觉是吧。不是，年轻时不睡觉跳河（我不清楚他多久会因性欲跳一次河），进了修道院就单纯不睡觉了？
+当然是接着卷啊！
+
+> Porro vigiliarum hunc morem servabant, ut, signo temporis personante, totum post synaxim Psalterium ante lucem complerent. Petrus vero hoc commune signum longe vigilando praeveniens, quidquid tamen noctis post synaxim restabat, continuatis excubiis transigere satagebat, ne communem scilicet videretur canonem solvere, qui ad injussa quoque se conabatur extendere. Noverat enim sacratius fore quod publica lege taxatur quam quod institutione privata dependitur, et quod gratuita munera, quantumlibet grandia, minime valeant a mandato legis offerentem absolvere, quo minus quae lege praefixa sunt studeat diligenter implere, cui nimirum licet quaelibet pro devotione adjicere, non tamen instituta majorum propriis amovere. Voluntaria quippe augere merito possunt, excusare omnino quae legis sunt, nequeunt. Denique dum hujuscemodi pernoctaret excubiis, tantam laesi cerebri passionem contraxit, quo vix vel modico somno jam refici posset, atque postquam, adhibito medicamine, de concepta passione divina opitulatione convaluit, sic jam discrete agere didicit, quatenus et remissionis torporem vitare, et praecipitationis cursum prudenti moderatione cohibere satageret. Qui nimirum dum cellulae stationem rigida censura servaret, et post assuetum psalmodiae, precum atque orationum persolutum sedula meditatione lectioni vacaret, tanta divinarum Scripturarum scientia claruit quanta saecularium antea non claruerat.
+>
+> 他们守夜的习惯是这样：时辰的记号一响，集会之后便在黎明前诵完整部《诗篇》。彼得却远远提早醒来，先于这共同的记号；集会之后夜里所余的一切时间，他都竭力以不断的守夜度过，免得自己既在份外之事上也勉力扩展，反倒看似破坏了共同的定规（`canon`）。因为他知道，由公共法规所定的，比由私人意愿所付出的更为神圣；而白白的献礼无论多大，也绝不能使献礼者免除律法的命令，以致他仍须勤谨完成律法所规定的事：他固然可以因虔诚而添加任何事，却不可以私意废除祖宗的定制。因为自愿之事确能加增功德，却绝不能免除律法所要求的事。后来，当他这样彻夜守夜时，竟患了极重的脑疾，以致几乎连少许睡眠都难以恢复；待他用上药物，靠神的帮助从所得之病康复之后，他学会了审慎行事：既竭力避免松懈的怠惰，也以明智的节制约束急躁的奔突。他既以严格的纪律守着小室的岗位，又在惯常的诵唱、祈求和祷告完毕之后，以勤勉的默想专心诵读，他在神圣经文中显出的学识之大，是他先前在世俗学问中所未曾显出的。
+
+接下来，我们先来看看 Fonte Avellana 的日程表——虽然是 Prior Damianus 时期的——以及其他修会和平信徒的日程表，看完了我们就能知道他这个失眠与偏头痛来得多活该了。
+
+首先是常规的日课。按照修道院的传统，公共日课（Synaxis）通常是在半夜（约凌晨 2 点左右）敲钟。正常修士会爬起来，诵完《诗篇集》，开始早上的劳作。而卷王达米安“longe vigilando praeveniens（远远提早醒来）”，也就是说，钟还没响，他就已经爬起来开始念经了；之后和大家一起念《诗篇集》；并且“quidquid tamen noctis post synaxim restabat, continuatis excubiis transigere satagebat（夜里所余的一切时间，他都竭力以不断的守夜度过）”。最后一段是正常的，在他当上院长之前，就不允许在日课后补觉。第一段不正常。
+
+先前我并未在 Letter 18 和 50 部分展开他们的具体日程，只截取了其中有关自我鞭笞的部分。这里我会截取后总结其中有关日程安排的部分，以便各位看看这家伙到底多久不睡觉：
+
+> 作者注释：
+>
+> 中世纪意大利隐修院采用随日出日落而动的季节时，且冬夏昼夜长短差异显著（意大利中部约北纬 43°）。下表中的 24 小时制时间仅为基于日课时辰与文本序列的近似推算，具体时刻随冬夏季节浮动。
+
+
+| 时段                   | 现代 24 小时制（大致）                                                 | 礼仪与日常活动                     | 制度细节与来源                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          |
+| :----------------------- | :----------------------------------------------------------------------- | :----------------------------------- | :---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| 夜间休眠期             | 约 20:30 – 01:30 / 02:30                                              | 夜间睡眠                           | 睡前严禁在天还亮时提前赶诵圣咏；必须在夜祷（Compline）之后方能进入夜间规律（Letter 50, §44）。在达米安改革前的旧制中，部分苦修者（如他自己）会在信号前很久即起身守夜。                                                                                                                                                                                                                                                                                                                                                                 |
+| 第一次集结信号         | 约 01:30 – 03:00（视季节与诵经速度提前于黎明 1.5–2.5 小时）          | 起身与前导《圣咏》                 | 达米安在任内确立的新序：夜间先发出第一次夜课信号，各人起身按常规诵念完一部《诗篇集》（Letter 50, §43）。在集体夜课开始之前，若天仍全黑或因身体/礼仪负担过重，允许回床再睡一会儿（§43）。                                                                                                                                                                                                                                                                                                                                              |
+| 第二次信号（临近黎明） | 约 04:00 – 05:30（夏约 04:00–04:30，冬约 05:30–06:00）              | 公共日课与晨祷                     | 《诗篇集》诵毕，第二次信号响起。听到信号后，整理仪容、留在密室的时间不得超过诵念 5 篇诗篇的时长，须迅速前往教堂（Letter 50, §46）。众人站立咏唱夜课，刻意安排在临近黎明（about daybreak）最易犯困之时，以清醒迎接日出（§43）。夜课之后绝对禁止回床再睡（§43）。许多辅助修士亦早起与住教堂附近的修士同唱夜间日课（§20）。                                                                                                                                                                                                            |
+| 清晨第一小时           | 约 06:00（日出时分 / Prime）                                           | 晨时经与私下认罪                   | 独居者在清晨第一小时（first hour of the morning）可诵念指定的私下认罪祷文，向天主与圣母诸圣忏悔（Letter 50, §64）。随后开启日间日课时辰。                                                                                                                                                                                                                                                                                                                                                                                              |
+| 上午至正午             | 约 06:30 – 12:00（含第三时辰 Terce 约 09:00、第六时辰 Sext 约 12:00） | 日课时辰、灵修阅读、默想与手工劳作 | • 日课时辰：全天完整咏唱与严格修道院相同的日课时辰（Letter 18, §10; Letter 50, §24）。• 日常圣咏：Letter 18 (§10) 规定两人同室每日共诵 2 部《诗篇集》（生者 1 部 + 亡者 1 部配 9 篇读经）；独居者生者 1 部、亡者半部或 1 部。Letter 50 (§45) 放宽为每人每日必诵 1 部，亡者诗篇可酌情诵全部、半部、三分之一或省略。• 阅读与劳作：在祈祷外研读院内藏书（新旧约全书、殉道者行传、教父讲道集及圣经注释等，Letter 18, §20；护书极严，不可手按字迹或沾烟火气，Letter 50, §47），并在密室从事手工制作或院方指派的劳作（§49, §52）。 |
+| 正午用膳（两餐日）     | 约 12:00 – 12:30                                                      | 午餐（Lunch）                      | 仅在非守斋日或允许两餐的庆节（如主日、周二、周四，视季节而定）用午餐。达米安提醒午餐须节制，以免晚餐时丧失食欲（Letter 50, §44）。                                                                                                                                                                                                                                                                                                                                                                                                     |
+| 夏季午间               | 约 12:30 – 14:30                                                      | 夏季午休（Siesta）                 | 前任院长时期白天不许小睡；达米安任内根据经验，夏季允许短暂午休，以换取夜间更早起身、更清醒地参与礼仪（Letter 50, §42）。其余时段坐立皆严防打瞌睡（§44）。                                                                                                                                                                                                                                                                                                                                                                             |
+| 下午第九时辰           | 15:00（3:00 P.M. / None）                                              | 第九时辰经与单餐热食               | 文本明确给出 3:00 P.M.：五旬节八日庆期至圣若翰节期间的周二（Letter 18, §5; Letter 50, §14）、Letter 50 (§39) 修订后的夏季周六，以及个别苦修长老的周日与周四（§33），均在下午 3:00 用一顿热餐/炖菜。                                                                                                                                                                                                                                                                                                                                 |
+| 傍晚                   | 约 17:00 – 18:30（随日落浮动）                                        | 晚祷（Vespers）与晚餐（Dinner）    | • 若同室有初学生，每周可在晚祷后获准与导师简短交谈 1–2 次（Letter 50, §46）。• 两餐日于傍晚用晚餐（dinner）；部分极严苦修者全年（除大庆节外）皆在日落（sundown）后方才进食（Letter 44, §10, §16）。                                                                                                                                                                                                                                                                                                                               |
+| 入夜睡前               | 约 19:00 – 20:30                                                      | 夜祷（Compline）与睡前认罪         | 按规定时间诵念夜祷（Compline），之后方能开始规定的后续诗篇（Letter 50, §44）；并在一天结束时诵念私下认罪祷文（§64），随后就寝。                                                                                                                                                                                                                                                                                                                                                                                                       |
+
+所以我们的达米安，就这么大概晚上 8:30 上床睡觉，或者压根没睡着，到了凌晨 2 点起来做日课，之后接着不睡。虽然说 5-6 小时的睡眠时间比较短，但至少很难让人出现剧烈的生理疾病或慢性问题。他大概提早醒来到了每天只睡不到四个小时甚至不睡的程度，活该他“tantam laesi cerebri passionem contraxit（患了极重的脑疾）”和“vix vel modico somno jam refici posset（几乎连少许睡眠都难以恢复）”。约翰的前一组用词并没有明确说明他到底是因为偏头痛疼到神志不清，还是因为长期睡眠不足导致出现了谵妄和幻觉，所以我猜测前者很大概率是严重的偏头痛和神经衰弱，还有可能是癫痫或脑水肿前兆；后者很可能是慢性失眠症。另外也是由于即使对于严格遵守日程表的修士，这个睡眠时长也比较短，容易日间犯困，所以达米安院长吸取了前任院长不允许日间小睡的教训，增设了夏季午休（Siesta）。
+
+> 作者剧场：
+>
+> （作者在 Damian 严重偏头痛趴桌子时去扒他衣服）
+>
+> Damian：我要写，就在我因极其严重的脑疾而陷入昏沉时，一个浑身散发着硫磺气息的魔鬼，猛地击打了我的头部，并试图对我进行不可饶恕的性侵犯……
+>
+> 作者：嘿，老师，您等一下。什么叫“魔鬼猛地击打您的头”？您那偏头痛是您自己天天熬夜、不睡觉、半夜跳冰河作出来的！您管这叫魔鬼暴揍？
+>
+> Damian：只要是在我身上发生的、让我痛苦的、且与你不正当行为伴随的突发状况，那就是魔鬼的作为！难道你要我说，是因为我自己的作息问题导致了头痛，然后被你趁虚而入扒了衣服？
+>
+> 作者：您搁这玩 DND 呢？我还成魔鬼了？
+>
+> Damian：给我看看你的角色卡。你这不就是魔鬼吗？
+>
+> 作者：那是个提夫林术士！
+>
+> Damian：你甚至连露出你的真面目都不敢。你的角呢？
+>
+> 作者：那是角色卡，不是我本人！不过老师，冤枉啊，我只是看您太疼了准备给您换上舒服点的衣服（其实是女仆装，作者没那么好心），顺便放点药。传记里没提你用的什么药，不过大概脱不开罂粟、缬草、藜芦类药物这些，效果无非是镇静、止痛甚至催吐（时代背景下的常用药是这样的），所以我还带了点我头痛时常用的布洛芬。以及冰块。当然其实就我个人经验，偏头痛时冰敷没那么大用，我当初冰敷基本屁用没有，还不如吐一顿有用。但是如果我们不怕冰淇淋或冰沙引发的神经性头痛的话，我们可以用它们做点甜点吃。另外藜芦类可能莫名其妙地真对症。我自己偏头痛时如果吐出来基本上都会舒服很多，很多偏头痛患者也反应吐了后症状减轻甚至消退，不过藜芦类有剧毒还是不建议您吃呢。
+
+至于作者剧场里的 Damian 话为什么这么多？作者要求的（笑）
+
+不过作者也可以为此找到理由，尽管某位院长在修道院内严禁各类形式的交流，但是他本人相当乐于插科打诨和开玩笑，如果作者把身份和场景安排为不禁止甚至必须说话的，那么，这些就是没问题的。反正他学生被他找进梦里时，他话也很多。
 
 ##### 圣母敬礼
 
